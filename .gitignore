@@ -24,7 +24,7 @@ wheels/
 *.spec
 
 # Database
-*.db
+# *.db  # 保留 police_data.db 作为示例数据库
 *.sqlite
 *.sqlite3
 
