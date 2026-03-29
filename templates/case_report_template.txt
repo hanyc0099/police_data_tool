@@ -1,0 +1,23 @@
+《{report_title}》案件统计报告
+
+一、案件基本情况
+本报告统计时间段为 {start_date} 至 {end_date}。
+期间共处理案件 {total_cases} 起，其中：
+{case_type_details}
+
+二、案件类型分布
+{case_type_distribution}
+
+三、时间趋势分析
+{time_trend_analysis}
+
+四、关键数据指标
+- 案件总数: {total_cases} 起
+- 平均每日案件数: {avg_daily_cases} 起
+- 最多案件类型: {top_case_type}
+
+五、研判结论与建议
+{analysis_conclusion}
+
+（本报告由公安办案数据分析辅助工具自动生成）
+生成时间: {generate_time}

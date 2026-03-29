@@ -1,0 +1,19 @@
+治安分析简报
+
+标题: {report_title}
+统计时段: {start_date} 至 {end_date}
+
+一、治安形势概述
+本时段内，辖区共接报警情 {total_cases} 起。与上一时段相比，{trend_description}。
+
+二、警情分类统计
+{case_type_distribution}
+
+三、重点问题
+{key_issues}
+
+四、建议措施
+{suggestions}
+
+（本简报由公安办案数据分析辅助工具自动生成）
+生成时间: {generate_time}
